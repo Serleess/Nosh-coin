@@ -26,7 +26,15 @@ td{padding:10px;border-bottom:1px solid #333}
 <p>The meme coin that eats the dip. Built on Solana. 1 Billion Supply. 0% Tax.</p>
 <a class="btn" href="https://pump.fun/coin/G4YwRjpyqWmyfHH12SFJHC4knC4KrzkmTRp9Gzbmpump">🚀 BUY NOW ON PUMP.FUN</a>
 <a class="btn2" href="https://dexscreener.com/solana/G4YwRjpyqWmyfHH12SFJHC4knC4KrzkmTRp9Gzbmpump">📊 VIEW CHART</a>
-<p>Contract:<br>G4YwRjpyqWmyfHH12SFJHC4knC4KrzkmTRp9Gzbmpump</p>
+<p>Contract:<br><span id="caText">G4YwRjpyqWmyfHH12SFJHC4knC4KrzkmTRp9Gzbmpump</span></p>
+<button onclick="copyCA()" style="background:#ffd166;color:#000;border:0;padding:10px 18px;border-radius:10px;font-weight:800;cursor:pointer;">📋 COPY CONTRACT</button>
+
+<script>
+function copyCA(){
+  navigator.clipboard.writeText("G4YwRjpyqWmyfHH12SFJHC4knC4KrzkmTRp9Gzbmpump");
+  alert("CA Copied! Paste it in pump.fun ✅");
+}
+</script>
 </div>
 
 <section>
